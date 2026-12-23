@@ -38,6 +38,29 @@ const chartConfig = {
   final: { label: "Final Exam", color: "var(--chart-3)" },
 } satisfies ChartConfig;
 
+const isFirstAttestation = (name: string) => {
+  const normalizedName = name.toLowerCase();
+  return normalizedName.includes('1st')
+    || normalizedName.includes('first')
+    || normalizedName.includes('attestation 1')
+    || normalizedName.includes('аттестация 1');
+};
+
+const isSecondAttestation = (name: string) => {
+  const normalizedName = name.toLowerCase();
+  return normalizedName.includes('2nd')
+    || normalizedName.includes('second')
+    || normalizedName.includes('attestation 2')
+    || normalizedName.includes('аттестация 2');
+};
+
+const isFinalCategory = (name: string) => {
+  const normalizedName = name.toLowerCase();
+  return normalizedName.includes('final')
+    || normalizedName.includes('финал')
+    || normalizedName.includes('итог');
+};
+
 export const GradeCalculator: React.FC<GradeCalculatorProps> = (props) => {
   const { user, loading } = useUser();
   if (loading) return <p className="text-sm text-muted-foreground">Loading calculator...</p>;
@@ -119,15 +142,14 @@ const GradeCalculatorContent: React.FC<GradeCalculatorProps> = ({
     if (!hasAnyScoreInput) return null;
 
     // Find the final exam category
-    const finalCategory = data.breakdown.find(cat => 
-      cat.name.toLowerCase().includes('final')
-    );
+    const finalCategoryIndex = data.breakdown.findIndex(cat => isFinalCategory(cat.name));
+    const finalCategory = data.breakdown[finalCategoryIndex];
     
     if (!finalCategory) return null;
     
     // Calculate earned points excluding final exam
     const earnedExcludingFinal = performanceData
-      .filter(item => !item.name.toLowerCase().includes('final'))
+      .filter((_, index) => index !== finalCategoryIndex)
       .reduce((acc, curr) => acc + curr.earned, 0);
     
     // Formula: earnedExcludingFinal + (neededFinalScore / 100 * finalExamWeight) = targetGrade
@@ -209,27 +231,17 @@ const GradeCalculatorContent: React.FC<GradeCalculatorProps> = ({
 
   // 3. Category Percentages for Attestations
   const att1 = useMemo(() => {
-    const item = performanceData.find(d => 
-      d.name.toLowerCase().includes('1st') || 
-      d.name.toLowerCase().includes('first') || 
-      d.name.toLowerCase().includes('attestation 1')
-    );
+    const item = performanceData.find(d => isFirstAttestation(d.name));
     return item ? item.percentage : null;
   }, [performanceData]);
 
   const att2 = useMemo(() => {
-    const item = performanceData.find(d => 
-      d.name.toLowerCase().includes('2nd') || 
-      d.name.toLowerCase().includes('second') || 
-      d.name.toLowerCase().includes('attestation 2')
-    );
+    const item = performanceData.find(d => isSecondAttestation(d.name));
     return item ? item.percentage : null;
   }, [performanceData]);
 
   const finalScore = useMemo(() => {
-    const item = performanceData.find(d => 
-      d.name.toLowerCase().includes('final')
-    );
+    const item = performanceData.find(d => isFinalCategory(d.name));
     return item ? item.percentage : null;
   }, [performanceData]);
 

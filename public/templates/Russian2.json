@@ -1,0 +1,47 @@
+{
+  "courseName": "Russian Language 2 (C1)",
+  "breakdown": [
+    {
+      "name": "Аттестация 1",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Оцениваемое задание №1: Публичное выступление",
+          "weight": 60
+        },
+        {
+          "name": "Рубежный контроль 1 (Midterm)",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "Аттестация 2",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Оцениваемое задание №2: написание эссе",
+          "weight": 60
+        },
+        {
+          "name": "Рубежный контроль 2 (Endterm)",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "Итоговый экзамен",
+      "overallWeight": 40,
+      "subItems": [
+        {
+          "name": "Итоговый экзамен",
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "totalWeightNote": "0.3*1 аттест + 0.3*2 аттест + 0,4*Итоговый экзамен",
+  "subjectName": "Russian Language 2 (C1)",
+  "teacher": "Moldakhmetova Saltanat",
+  "yearLabel": "2026-2027"
+}

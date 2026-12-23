@@ -1,62 +1,80 @@
 {
+  "courseName": "Probability and Statistics",
   "breakdown": [
     {
       "name": "1st attestation",
+      "overallWeight": 30,
       "subItems": [
         {
-          "name": "Homework 1 - Practice",
-          "weight": 25,
-          "description": "50% of Homework 1 mark"
+          "name": "Problem set-1",
+          "weight": 6
         },
         {
-          "name": "Homework 1 - Reflection questions",
-          "weight": 25,
-          "description": "50% of Homework 1 mark"
+          "name": "Problem set-2",
+          "weight": 8
         },
         {
-          "name": "Mid Term",
-          "weight": 50,
-          "description": "Mid-term examination"
+          "name": "Problem set-3",
+          "weight": 8
+        },
+        {
+          "name": "Problem set-4",
+          "weight": 8
+        },
+        {
+          "name": "Quiz-1",
+          "weight": 20
+        },
+        {
+          "name": "Midterm Exam",
+          "weight": 50
         }
-      ],
-      "maxPoints": 100,
-      "overallWeight": 30
+      ]
     },
     {
       "name": "2nd attestation",
+      "overallWeight": 30,
       "subItems": [
         {
-          "name": "Homework 2 - Practice",
-          "weight": 25,
-          "description": "50% of Homework 2 mark"
+          "name": "Problem set-5",
+          "weight": 6
         },
         {
-          "name": "Homework 2 - Reflection questions",
-          "weight": 25,
-          "description": "50% of Homework 2 mark"
+          "name": "Problem set-6",
+          "weight": 8
         },
         {
-          "name": "End Term",
-          "weight": 50,
-          "description": "End-term examination"
+          "name": "Problem set-7",
+          "weight": 8
+        },
+        {
+          "name": "Problem set-8",
+          "weight": 8
+        },
+        {
+          "name": "Quiz-2",
+          "weight": 20
+        },
+        {
+          "name": "Endterm Exam",
+          "weight": 50
         }
-      ],
-      "maxPoints": 100,
-      "overallWeight": 30
+      ]
     },
     {
       "name": "Final exam",
+      "overallWeight": 40,
       "subItems": [
         {
           "name": "Written Exam",
-          "weight": 100,
-          "description": "Final written examination"
+          "weight": 100
         }
-      ],
-      "maxPoints": 100,
-      "overallWeight": 40
+      ]
     }
   ],
-  "courseName": "Probability and Statistics",
-  "totalWeightNote": "0,3 * 1st Att + 0,3 * 2nd Att + 0,4 * Final"
+  "gradingScale": [],
+  "totalWeightNote": "Total = 0.3 * 1st Att + 0.3 * 2nd Att + 0.4 * Final = 100",
+  "subjectName": "Probability and Statistics",
+  "teacher": "Saleshova Sabina",
+  "yearLabel": "2026-2027"
 }

@@ -1,5 +1,65 @@
 [
   {
+    "slug": "advanced-programming-python",
+    "name": "Advanced Programming (Python)",
+    "teacher": "Tankeyev Samat",
+    "courseName": "Advanced Programming (Python)",
+    "description": "Calculate your Advanced Programming (Python) course grade across assignments, midterm, endterm, and final project components.",
+    "file": "AdvancedPython.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
+    "slug": "introduction-to-embedded-systems",
+    "name": "Introduction to embedded systems",
+    "teacher": "Kalikova Aigerim",
+    "courseName": "Introduction to embedded systems",
+    "description": "Learn the fundamentals of embedded systems and their applications in real-world scenarios.",
+    "file": "EmbeddedSystems.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
+    "slug": "cryptography",
+    "name": "Cryptography",
+    "teacher": "Syzdykbayev Kuanysh",
+    "courseName": "Cryptography",
+    "description": "Explore the principles and applications of cryptography in securing information.",
+    "file": "Cryptography.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
+    "slug": "oss",
+    "name": "Operating Systems Security",
+    "teacher": "Sapash Syrym",
+    "courseName": "Operating Systems Security",
+    "description": "Understand the security aspects of operating systems and how to protect them from threats.",
+    "file": "OSS.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
+    "slug": "probability-and-statistics",
+    "name": "Probability and Statistics",
+    "teacher": "Saleshova Sabina",
+    "courseName": "Probability and Statistics",
+    "description": "Calculate your Probability and Statistics course grade across assignments, midterm, endterm, and final project components.",
+    "file": "ProbabilityStatistics.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
+    "slug": "russian-language-2-c1",
+    "name": "Russian Language 2 (C1)",
+    "teacher": "Moldakhmetova Saltanat",
+    "courseName": "Russian Language 2 (C1)",
+    "description": "Calculate your Russian Language 2 (C1) course grade across assignments, midterm, endterm, and final project components.",
+    "file": "Russian2.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
     "slug": "cpp",
     "name": "Programming C++",
     "teacher": "",
@@ -186,16 +246,6 @@
     "courseName": "Computer Networks",
     "description": "Calculate Computer Networks grades with a standard 30/30/40 attestation grading structure.",
     "file": "ComputerNetworks.json",
-    "type": "template",
-    "tags": ["ALL"]
-  },
-  {
-    "slug": "probability-statistics",
-    "name": "Probability and Statistics",
-    "teacher": "",
-    "courseName": "Probability and Statistics",
-    "description": "Calculate Probability and Statistics grades with a standard 30/30/40 attestation grading structure.",
-    "file": "ProbabilityStatistics.json",
     "type": "template",
     "tags": ["ALL"]
   },

@@ -1,0 +1,64 @@
+{
+  "courseName": "Operating Systems Security",
+  "breakdown": [
+    {
+      "name": "1st attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 1",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 2",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 3",
+          "weight": 20
+        },
+        {
+          "name": "Midterm exam",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "2nd attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 4",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 5",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 6",
+          "weight": 20
+        },
+        {
+          "name": "Endterm exam",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "Final exam",
+      "overallWeight": 40,
+      "subItems": [
+        {
+          "name": "Exam (Paper based MCQ + Open Questions)",
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "gradingScale": [],
+  "totalWeightNote": "Total = 0.3 * 1st Att. + 0.3 * 2nd Att. + 0.4 * Final",
+  "subjectName": "Operating Systems Security",
+  "teacher": "Sapash Syrym",
+  "yearLabel": "2026-2027"
+}

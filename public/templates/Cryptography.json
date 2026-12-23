@@ -1,0 +1,64 @@
+{
+  "courseName": "Cryptography",
+  "breakdown": [
+    {
+      "name": "1st attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 1",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 2",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 3",
+          "weight": 20
+        },
+        {
+          "name": "Midterm",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "2nd attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 1",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 2",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 3",
+          "weight": 20
+        },
+        {
+          "name": "Endterm",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "Final exam",
+      "overallWeight": 40,
+      "subItems": [
+        {
+          "name": "Exam (Paper-based MCQ)",
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "gradingScale": [],
+  "totalWeightNote": "Total = 0.3*1st Att + 0.3*2nd Att + 0.4*Final",
+  "subjectName": "Cryptography",
+  "teacher": "Syzdykbayev Kuanysh",
+  "yearLabel": "2026-2027"
+}

@@ -1,0 +1,64 @@
+{
+  "courseName": "Introduction to embedded systems",
+  "breakdown": [
+    {
+      "name": "1st Attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 1 (Week 2): Assembly Programming - Loops, Jumps and Calls",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 2 (Week 3): I/O Port Programming and Addressing Modes",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 3 (Week 4): Arithmetic and Logic Instructions; 8051 Programming in C",
+          "weight": 20
+        },
+        {
+          "name": "Midterm Examination (Week 5)",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "2nd Attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 4 (Week 6): Timer and Serial Port Programming",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 5 (Week 7): Interrupts, LCD and Keypad Interfacing",
+          "weight": 20
+        },
+        {
+          "name": "Assignment 6 (Week 8): ADC, DAC, Sensor and External Memory Interfacing",
+          "weight": 20
+        },
+        {
+          "name": "Endterm Examination (Week 10)",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "Final Exam",
+      "overallWeight": 40,
+      "subItems": [
+        {
+          "name": "Final Examination",
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "gradingScale": [],
+  "totalWeightNote": "Total = 0.3 x Att. 1 + 0.3 x Att. 2 + 0.4 x Final",
+  "subjectName": "Introduction to embedded systems",
+  "teacher": "Kalikova Aigerim",
+  "yearLabel": "2026-2027"
+}

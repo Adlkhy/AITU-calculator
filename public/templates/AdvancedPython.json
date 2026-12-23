@@ -1,0 +1,55 @@
+{
+  "courseName": "Advanced Programming (Python)",
+  "breakdown": [
+    {
+      "name": "1st attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 1: functions, exceptions, files, regular expressions",
+          "weight": 30
+        },
+        {
+          "name": "Assignment 2: classes, unit tests, NumPy",
+          "weight": 30
+        },
+        {
+          "name": "Midterm",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "2nd attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 3: pandas basics and data cleaning",
+          "weight": 30
+        },
+        {
+          "name": "Assignment 4: groupby, pivot tables, merge, SQLite",
+          "weight": 30
+        },
+        {
+          "name": "Endterm",
+          "weight": 40
+        }
+      ]
+    },
+    {
+      "name": "Final project",
+      "overallWeight": 40,
+      "subItems": [
+        {
+          "name": "Presentation of final project",
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "gradingScale": [],
+  "totalWeightNote": "Total = 0.3 x 1st attestation + 0.3 x 2nd attestation + 0.4 x Final project",
+  "teacher": "Tankeyev Samat",
+  "yearLabel": "2026-2027"
+}
