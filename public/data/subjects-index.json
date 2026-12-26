@@ -1,5 +1,15 @@
 [
   {
+    "slug": "database-programming-plsql",
+    "name": "Database Programming PL/SQL",
+    "teacher": "Alimzhan Assel",
+    "courseName": "Database Programming PL/SQL",
+    "description": "Calculate your Database Programming PL/SQL course grade across assignments, midterm, endterm, and final project components.",
+    "file": "DatabaseProgramming.json",
+    "type": "template",
+    "tags": ["CS", "SE", "BDA", "IIOT"]
+  },
+  {
     "slug": "advanced-programming-python",
     "name": "Advanced Programming (Python)",
     "teacher": "Tankeyev Samat",

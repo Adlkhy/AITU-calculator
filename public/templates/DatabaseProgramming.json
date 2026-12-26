@@ -1,0 +1,64 @@
+{
+  "courseName": "Database Programming PL/SQL",
+  "breakdown": [
+    {
+      "name": "1st attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 1 (Weeks 1-2)",
+          "weight": 25
+        },
+        {
+          "name": "Assignment 2 (Weeks 3-5)",
+          "weight": 25
+        },
+        {
+          "name": "Quiz",
+          "weight": 20
+        },
+        {
+          "name": "Midterm Exam",
+          "weight": 30
+        }
+      ]
+    },
+    {
+      "name": "2nd attestation",
+      "overallWeight": 30,
+      "subItems": [
+        {
+          "name": "Assignment 3 (Weeks 6-7)",
+          "weight": 25
+        },
+        {
+          "name": "Assignment 4 (Weeks 8-9)",
+          "weight": 25
+        },
+        {
+          "name": "Quiz",
+          "weight": 20
+        },
+        {
+          "name": "Endterm Exam",
+          "weight": 30
+        }
+      ]
+    },
+    {
+      "name": "Final exam",
+      "overallWeight": 40,
+      "subItems": [
+        {
+          "name": "Mixed quiz (MCQ and/or open questions)",
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "gradingScale": [],
+  "totalWeightNote": "Total = 0.3 * 1st Att + 0.3 * 2nd Att + 0.4 * Final = 100",
+  "subjectName": "Database Programming PL/SQL",
+  "teacher": "",
+  "yearLabel": "2026-2027"
+}
